@@ -25,7 +25,7 @@ reduciendo el tiempo de configuración de **~240 minutos a ~25 minutos por aula*
 | [Architecture](https://github.com/chartorresgg/canvas-automation/wiki/Architecture) | Clean Architecture, patrones de diseño y flujo del sistema |
 | [API Reference](https://github.com/chartorresgg/canvas-automation/wiki/API%E2%80%90Reference) | Los 9 endpoints REST con contratos de entrada/salida |
 | [Conventions](Conventions) | Conventional Commits, nomenclatura y estándares de código |
-| [Troubleshooting](Troubleshooting) | Errores frecuentes y sus soluciones |
+| [Troubleshooting](https://github.com/chartorresgg/canvas-automation/wiki/Troubleshooting) | Errores frecuentes y sus soluciones |
 
 ---
 
