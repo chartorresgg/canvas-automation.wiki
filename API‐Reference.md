@@ -394,3 +394,36 @@ unidad-{n}-material-interactivo-{num}         ← Storyline MF
 material-de-trabajo-interactivo-{num}         ← Storyline MT
 unidad-{n}-material-de-trabajo-interactivo-{num}  ← Storyline MT con unidad
 ```
+
+
+## Herramientas de prueba
+
+### Swagger UI — Documentación interactiva
+
+La API expone documentación interactiva autogenerada por FastAPI en:
+
+```
+https://canvas-aulas-api.onrender.com/docs
+```
+
+Desde Swagger UI puedes explorar todos los endpoints, ver sus parámetros
+y ejecutar requests directamente en el navegador sin herramientas adicionales.
+
+### Colección de Postman
+
+Para pruebas automatizadas con validaciones y flujo completo, importa la
+colección oficial del proyecto:
+
+**[📥 Descargar colección Postman](https://charlie-1572114.postman.co/workspace/Charlie's-Workspace~4ddae0bd-d394-42e3-86e5-beba8b68a2e1/collection/43848137-fcae5987-0cb9-4386-b10b-d21b477a380b?action=share&creator=43848137)**
+**[🌐 Ver colección pública](https://documenter.getpostman.com/view/43848137/2sBXqRiwQ2)**
+
+La colección incluye:
+- Variables de entorno configuradas (`base_url`, `session_id`)
+- Login automático que guarda el `session_id` para todos los requests
+- Tests de validación por endpoint
+- Ejemplos de respuesta documentados
+
+**Flujo de prueba recomendado:**
+1. Ejecutar **01 — Autenticación → Login** primero
+2. El `session_id` se guarda automáticamente
+3. Ejecutar los endpoints en el orden de las carpetas
