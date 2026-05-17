@@ -414,8 +414,8 @@ y ejecutar requests directamente en el navegador sin herramientas adicionales.
 Para pruebas automatizadas con validaciones y flujo completo, importa la
 colección oficial del proyecto:
 
-**[📥 Descargar colección Postman](https://charlie-1572114.postman.co/workspace/Charlie's-Workspace~4ddae0bd-d394-42e3-86e5-beba8b68a2e1/collection/43848137-fcae5987-0cb9-4386-b10b-d21b477a380b?action=share&creator=43848137)**
-**[🌐 Ver colección pública](https://documenter.getpostman.com/view/43848137/2sBXqRiwQ2)**
+* **[📥 Descargar colección Postman](https://charlie-1572114.postman.co/workspace/Charlie's-Workspace~4ddae0bd-d394-42e3-86e5-beba8b68a2e1/collection/43848137-fcae5987-0cb9-4386-b10b-d21b477a380b?action=share&creator=43848137)**
+* **[🌐 Ver colección pública](https://documenter.getpostman.com/view/43848137/2sBXqRiwQ2)**
 
 La colección incluye:
 - Variables de entorno configuradas (`base_url`, `session_id`)
