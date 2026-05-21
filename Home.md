@@ -38,7 +38,7 @@ reduciendo el tiempo de configuración de **~240 minutos a ~25 minutos por aula*
 | Sprint 3 | Automatización y monitoreo | HU-09 a HU-11, HU-14 | ✅ Completo |
 | Sprint 4 | Resiliencia y despliegue | HU-12, HU-13, HU-15 | ✅ Completo |
 
-**Fase 1 completa:** 15 Historias de Usuario · 81 Story Points · 400+ tests unitarios
+**Fase 1 completa:** 17 Historias de Usuario · 84 Story Points · 400+ tests unitarios
 
 ---
 
