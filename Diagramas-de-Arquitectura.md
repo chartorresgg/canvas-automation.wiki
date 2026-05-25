@@ -11,7 +11,7 @@
 ---
 
 ## Diagrama de Casos de Uso
-![Diagrama de Casos de Uso](https://github.com/user-attachments/assets/ee4a7562-f44c-4c5c-a3b5-8052d63324da)
+![Diagrama de Casos de Uso](https://github.com/user-attachments/assets/855ebc97-903b-4db1-aa8c-7e4d7d4bcbbe)
 
 ---
 
