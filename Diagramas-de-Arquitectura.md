@@ -4,7 +4,7 @@
 <img width="2123" height="1139" alt="Diagrama de Despliegue" src="https://github.com/user-attachments/assets/8eebbb88-cd94-429c-81c9-5ab5d5492fb0" />
 
 ## Diagrama de Arquitectura — Clean Architecture
-<img width="1701" height="1100" alt="Diagrama de Clean Architecture" src="https://github.com/user-attachments/assets/2bfc0fd4-18fd-4fb8-8dfa-26efcad7ed6c" />
+[<img width="1701" height="1100" alt="Diagrama de Clean Architecture" src="https://github.com/user-attachments/assets/2bfc0fd4-18fd-4fb8-8dfa-26efcad7ed6c" />](https://github.com/chartorresgg/canvas-automation/issues/2#issue-4518827305)
 
 ## Diagrama de Casos de Uso
 <img width="1264" height="955" alt="Diagrama de Casos de Uso" src="https://github.com/user-attachments/assets/fa9cfc63-ebf4-4fde-ba0f-cdf57faee688" />
