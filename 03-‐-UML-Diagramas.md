@@ -16,9 +16,7 @@
 ---
 
 ## Diagrama de Clases
-![Diagrama de Clases](https://github.com/user-attachments/assets/b7bf2e99-0bb7-4e33-a371-55691f06639c>
-)
-
+![Diagrama de Clases](https://github.com/user-attachments/assets/1a0dcae5-70e7-4644-8210-01365c406990)
 
 ---
 
